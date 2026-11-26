@@ -3,11 +3,6 @@ name: iOS release
 # Every merge to main that touches the app becomes a TestFlight build. Moving a
 # build to the App Store is a separate, manual step in App Store Connect.
 on:
-  push:
-    branches: [main]
-    paths:
-      - "ios/**"
-      - ".github/workflows/ios-release.yml"
   workflow_dispatch:
 
 # Builds are numbered by run, so two uploads must not race each other.

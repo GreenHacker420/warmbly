@@ -4,15 +4,6 @@ name: Go cache
 # another PR or queue entry saved; only caches saved on main are shared. This
 # saves the Go module and build cache, and the built lint tools, on main.
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'go.mod'
-      - 'go.sum'
-      - 'Makefile'
-      - '.github/workflows/go-cache.yml'
-  schedule:
-    - cron: '17 4 * * 1'
   workflow_dispatch:
 
 permissions:

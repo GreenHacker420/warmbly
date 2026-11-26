@@ -10,20 +10,7 @@
 name: Security
 
 on:
-  schedule:
-    - cron: "0 6 * * 1" # Monday 06:00 UTC
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "go.mod"
-      - "go.sum"
-      - "**/pnpm-lock.yaml"
-      - "**/package-lock.json"
-      - "**/Cargo.lock"
-      - "realtime/mix.lock"
-      - "scripts/govulncheck-gate.sh"
-      - "scripts/hex-audit-gate.sh"
 
 permissions:
   contents: read

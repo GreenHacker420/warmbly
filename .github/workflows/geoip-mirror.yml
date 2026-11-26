@@ -17,8 +17,6 @@ name: GeoIP mirror
 # images, which is a licence constraint and not a convenience one.
 
 on:
-  schedule:
-    - cron: "17 4 * * 2,5"
   workflow_dispatch:
 
 concurrency:

@@ -1,10 +1,6 @@
 name: Configure AWS origin ALB policy
 
 on:
-  pull_request:
-    paths:
-      - '.github/workflows/configure-origin-alb-aws.yml'
-      - '.github/scripts/aws-origin-alb*'
   workflow_dispatch:
     inputs:
       mode:

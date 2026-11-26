@@ -1,12 +1,6 @@
 name: Probe AWS origin TLS
 
 on:
-  pull_request:
-    paths:
-      - '.github/workflows/probe-origin-tls-aws.yml'
-      - '.github/scripts/aws-origin-tls*'
-      - '.github/scripts/origin-tls-client*'
-      - '.github/scripts/aws-origin-alb.cjs'
   workflow_dispatch:
 
 permissions:

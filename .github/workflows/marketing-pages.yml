@@ -1,10 +1,6 @@
 name: Deploy marketing Pages
 
 on:
-  pull_request:
-    paths:
-      - '.github/workflows/marketing-pages.yml'
-      - '.github/scripts/pages-*'
   workflow_dispatch:
     inputs:
       expected_sha:

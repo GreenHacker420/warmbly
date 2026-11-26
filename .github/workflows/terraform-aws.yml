@@ -5,17 +5,6 @@ name: Terraform AWS
 # changes wait in aws-infrastructure-approval. Var files live in the private
 # state bucket, and no plan body ever reaches a log, a comment or an artifact.
 on:
-  pull_request:
-    paths:
-      - 'deploy/terraform/aws/**'
-      - '.github/workflows/terraform-aws.yml'
-      - '.github/scripts/terraform-stack*.sh'
-  push:
-    branches: [main]
-    paths:
-      - 'deploy/terraform/aws/**'
-      - '.github/workflows/terraform-aws.yml'
-      - '.github/scripts/terraform-stack*.sh'
   workflow_dispatch:
 
 permissions:

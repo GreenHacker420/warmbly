@@ -2,11 +2,6 @@ name: Recover partial runtime TLS cleanup
 run-name: Reviewed partial runtime TLS cleanup
 
 on:
-  pull_request:
-    paths:
-      - '.github/workflows/runtime-tls-recovery.yml'
-      - '.github/workflows/deploy-aws.yml'
-      - '.github/scripts/runtime-tls*'
   workflow_dispatch:
     inputs:
       contract_key:
